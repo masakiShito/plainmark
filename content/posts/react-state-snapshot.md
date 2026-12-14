@@ -16,8 +16,8 @@ review_date: "2026-09-10"
 tested_path: "examples/react-state"
 test_command: "node --test"
 ci_status: "passing"
-ci_checked_at: "2026-12-06T23:46:28Z"
-ci_run_url: "https://github.com/masakiShito/plainmark/actions/runs/47718192708"
+ci_checked_at: "2026-12-14T07:17:46Z"
+ci_run_url: "https://github.com/masakiShito/plainmark/actions/runs/49233982376"
 ---
 
 Reactを書いていると、次のコードが直感に反して見えることがあります。
